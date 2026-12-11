@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">CarRental</string>
+    <string name="author_title">Об авторе</string>
+    <string name="author_student_name">Негара Станислав Сергеевич</string>
+    <string name="author_group">405-ИС-23</string>
+    <string name="author_topic">АрендаАвто</string>
+    <string name="author_discipline">МДК.01.03. Разработка мобильных приложений</string>
+    <string name="author_supervisor">Кусков Федор Витальевич</string>
+    <string name="author_details">Подробнее о проекте</string>
+    <string name="author_hide_details">Скрыть подробности</string>
+    <string name="author_extra">CarRental — мобильное приложение для просмотра каталога автомобилей и оформления аренды. Приложение позволяет регистрироваться, управлять личным профилем, просматривать историю операций и работать с каталогом автомобилей.</string>
+    <string name="author_back">Назад</string>
+    <string name="author_avatar_description">Аватар студента</string>
+    <string name="author_project_description">Индивидуальный проект на тему «АрендаАвто» по дисциплине «МДК.01.03. Разработка мобильных приложений».</string>
+    <string name="author_supervisor_text">Руководитель проекта: Кусков Федор Витальевич</string>
+</resources>
